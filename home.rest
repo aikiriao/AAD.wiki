@@ -15,7 +15,7 @@ mp3, ogg, opusなどの変換符号化より音質は悪いですが、デコー
 設計指針
 ===============
 
-ADPCMと言うと、IMA-ADPCM, MS-ADPCM, ITU-T G.726.が有名です。
+ADPCMと言うと、IMA-ADPCM, MS-ADPCM, ITU-T G.726が有名です。
 
 本コーデックではそれらの良いとこ取りを目指しました。ポイントは
 
